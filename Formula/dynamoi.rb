@@ -1,8 +1,8 @@
 class Dynamoi < Formula
   desc "Music promotion and distribution, built for AI agents"
   homepage "https://dynamoi.com"
-  url "https://registry.npmjs.org/dynamoi/-/dynamoi-0.2.21.tgz"
-  sha256 "d02d594edeaff802a14ac613fb6d1f28b56bca8b917fc755cd3a1c7c5ee864a1"
+  url "https://registry.npmjs.org/dynamoi/-/dynamoi-0.2.22.tgz"
+  sha256 "e2eb01036ef9aa47c6f243cd37db4941de86b7cb94b03afdd98ebe09c8d92052"
   license "MIT"
 
   depends_on "node"
